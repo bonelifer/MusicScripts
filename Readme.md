@@ -3,6 +3,8 @@
 Two independent script collections for maintaining a local music library: fetching and
 resizing album cover art, and automating MusicBrainz Picard imports.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 | Project | Purpose |
 |---|---|
 | [artwork-update](./artwork-update/README.md) | Fetches album covers from four sources, resizes/compresses them, cleans up backups and redundant copies, applies ReplayGain, and validates MP3s. |
